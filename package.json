@@ -28,12 +28,12 @@
     "openapi": "pnpm --filter @mercurio/api openapi && pnpm --filter @mercurio/web api:types"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "dependency-cruiser": "^18.7.2",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "dependency-cruiser": "^18.9.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10"
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.2"
   },
   "lint-staged": {
     "*.{ts,tsx,js,mjs,json,css,md,yml,yaml,html}": "prettier --write",
